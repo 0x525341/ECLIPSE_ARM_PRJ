@@ -39,7 +39,6 @@ enum timer_name {
 #if defined ( STM32F373xC )
 	TIMER_12= (uint32_t)TIM12,
 	TIMER_13 = (uint32_t)TIM13,
-	TIMER_14 = (uint32_t)TIM14,
 #endif
 
 #if defined ( STM32F030x6 ) || defined ( STM32F373xC )

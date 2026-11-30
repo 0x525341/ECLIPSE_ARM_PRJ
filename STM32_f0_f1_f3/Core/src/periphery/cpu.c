@@ -11,6 +11,7 @@
 #elif defined ( STM32F373xC )
 #include "system_stm32f3xx.h"
 #include "stm32f3xx_ll_system.h"
+#include "stm32f3xx_ll_pwr.h"
 #endif
 
 static uint32_t get_clock(void) {

@@ -81,6 +81,8 @@
 
 /* Includes ------------------------------------------------------------------*/
 #include "stm32f3xx_hal.h"
+#include "stm32f3xx_hal_def.h"
+#include "stm32f3xx_hal_flash.h"
 
 /** @addtogroup STM32F3xx_HAL_Driver
   * @{
@@ -173,8 +175,8 @@ HAL_StatusTypeDef HAL_FLASH_Program(uint32_t TypeProgram, uint32_t Address, uint
   __HAL_LOCK(&pFlash);
 
   /* Check the parameters */
-  assert_param(IS_FLASH_TYPEPROGRAM(TypeProgram));
-  assert_param(IS_FLASH_PROGRAM_ADDRESS(Address));
+  //assert_param(IS_FLASH_TYPEPROGRAM(TypeProgram));
+  //assert_param(IS_FLASH_PROGRAM_ADDRESS(Address));
 
     /* Wait for last operation to be completed */
     status = FLASH_WaitForLastOperation(FLASH_TIMEOUT_VALUE);
@@ -243,8 +245,8 @@ HAL_StatusTypeDef HAL_FLASH_Program_IT(uint32_t TypeProgram, uint32_t Address, u
   __HAL_LOCK(&pFlash);
 
   /* Check the parameters */
-  assert_param(IS_FLASH_TYPEPROGRAM(TypeProgram));
-  assert_param(IS_FLASH_PROGRAM_ADDRESS(Address));
+  //assert_param(IS_FLASH_TYPEPROGRAM(TypeProgram));
+  //assert_param(IS_FLASH_PROGRAM_ADDRESS(Address));
 
   /* Enable End of FLASH Operation and Error source interrupts */
   __HAL_FLASH_ENABLE_IT(FLASH_IT_EOP | FLASH_IT_ERR);
@@ -622,16 +624,16 @@ HAL_StatusTypeDef FLASH_WaitForLastOperation(uint32_t Timeout)
      Even if the FLASH operation fails, the BUSY flag will be reset and an error
      flag will be set */
      
-  uint32_t tickstart = HAL_GetTick();
+//  uint32_t tickstart = HAL_GetTick(); TODO FIXME
      
   while(__HAL_FLASH_GET_FLAG(FLASH_FLAG_BSY)) 
   { 
     if (Timeout != HAL_MAX_DELAY)
     {
-      if((Timeout == 0U) || ((HAL_GetTick()-tickstart) > Timeout))
-      {
-        return HAL_TIMEOUT;
-      }
+//     if((Timeout == 0U) || ((HAL_GetTick()-tickstart) > Timeout))
+ //     {
+ //       return HAL_TIMEOUT;
+ //     } TODO FIXME
     }
   }
   

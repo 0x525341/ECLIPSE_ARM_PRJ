@@ -26,7 +26,8 @@
 #endif
 
 /* Includes ------------------------------------------------------------------*/
-//#include "stm32f3xx_hal_conf.h"
+#include "stm32f3xx_hal_def.h"
+#include "stdint.h"
 
 /** @addtogroup STM32F3xx_HAL_Driver
   * @{

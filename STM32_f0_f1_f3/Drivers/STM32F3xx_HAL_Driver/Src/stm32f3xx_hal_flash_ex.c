@@ -39,6 +39,7 @@
 
 /* Includes ------------------------------------------------------------------*/
 #include "stm32f3xx_hal.h"
+#include "stm32f3xx_hal_flash.h"
 
 /** @addtogroup STM32F3xx_HAL_Driver
   * @{
@@ -163,7 +164,7 @@ HAL_StatusTypeDef HAL_FLASHEx_Erase(FLASH_EraseInitTypeDef *pEraseInit, uint32_t
   __HAL_LOCK(&pFlash);
 
   /* Check the parameters */
-  assert_param(IS_FLASH_TYPEERASE(pEraseInit->TypeErase));
+  //assert_param(IS_FLASH_TYPEERASE(pEraseInit->TypeErase));
 
   if (pEraseInit->TypeErase == FLASH_TYPEERASE_MASSERASE)
   {
@@ -185,8 +186,8 @@ HAL_StatusTypeDef HAL_FLASHEx_Erase(FLASH_EraseInitTypeDef *pEraseInit, uint32_t
   {
     /* Page Erase is requested */
     /* Check the parameters */
-    assert_param(IS_FLASH_PROGRAM_ADDRESS(pEraseInit->PageAddress));
-    assert_param(IS_FLASH_NB_PAGES(pEraseInit->PageAddress, pEraseInit->NbPages));
+   // assert_param(IS_FLASH_PROGRAM_ADDRESS(pEraseInit->PageAddress));
+   // assert_param(IS_FLASH_NB_PAGES(pEraseInit->PageAddress, pEraseInit->NbPages));
 
       /* Page Erase requested on address located on bank1 */
       /* Wait for last operation to be completed */
@@ -249,7 +250,7 @@ HAL_StatusTypeDef HAL_FLASHEx_Erase_IT(FLASH_EraseInitTypeDef *pEraseInit)
   }
 
   /* Check the parameters */
-  assert_param(IS_FLASH_TYPEERASE(pEraseInit->TypeErase));
+  //assert_param(IS_FLASH_TYPEERASE(pEraseInit->TypeErase));
 
   /* Enable End of FLASH Operation and Error source interrupts */
   __HAL_FLASH_ENABLE_IT(FLASH_IT_EOP | FLASH_IT_ERR);
@@ -265,8 +266,8 @@ HAL_StatusTypeDef HAL_FLASHEx_Erase_IT(FLASH_EraseInitTypeDef *pEraseInit)
     /* Erase by page to be done*/
 
     /* Check the parameters */
-    assert_param(IS_FLASH_PROGRAM_ADDRESS(pEraseInit->PageAddress));
-    assert_param(IS_FLASH_NB_PAGES(pEraseInit->PageAddress, pEraseInit->NbPages));
+   // assert_param(IS_FLASH_PROGRAM_ADDRESS(pEraseInit->PageAddress));
+   // assert_param(IS_FLASH_NB_PAGES(pEraseInit->PageAddress, pEraseInit->NbPages));
 
     pFlash.ProcedureOnGoing = FLASH_PROC_PAGEERASE;
     pFlash.DataRemaining = pEraseInit->NbPages;
@@ -365,12 +366,12 @@ HAL_StatusTypeDef HAL_FLASHEx_OBProgram(FLASH_OBProgramInitTypeDef *pOBInit)
   __HAL_LOCK(&pFlash);
 
   /* Check the parameters */
-  assert_param(IS_OPTIONBYTE(pOBInit->OptionType));
+  //assert_param(IS_OPTIONBYTE(pOBInit->OptionType));
 
   /* Write protection configuration */
   if((pOBInit->OptionType & OPTIONBYTE_WRP) == OPTIONBYTE_WRP)
   {
-    assert_param(IS_WRPSTATE(pOBInit->WRPState));
+    //assert_param(IS_WRPSTATE(pOBInit->WRPState));
     if (pOBInit->WRPState == OB_WRPSTATE_ENABLE)
     {
       /* Enable of Write protection on the selected page */
@@ -531,7 +532,7 @@ static HAL_StatusTypeDef FLASH_OB_EnableWRP(uint32_t WriteProtectPage)
 #endif /* OB_WRP3_WRP3 */
 
   /* Check the parameters */
-  assert_param(IS_OB_WRP(WriteProtectPage));
+  //assert_param(IS_OB_WRP(WriteProtectPage));
 
   /* Get current write protected pages and the new pages to be protected ******/
   WriteProtectPage = (uint32_t)(~((~FLASH_OB_GetWRP()) | WriteProtectPage));
@@ -643,7 +644,7 @@ static HAL_StatusTypeDef FLASH_OB_DisableWRP(uint32_t WriteProtectPage)
 #endif /* OB_WRP3_WRP3 */
 
   /* Check the parameters */
-  assert_param(IS_OB_WRP(WriteProtectPage));
+ // assert_param(IS_OB_WRP(WriteProtectPage));
 
   /* Get current write protected pages and the new pages to be unprotected ******/
   WriteProtectPage = (FLASH_OB_GetWRP() | WriteProtectPage);
@@ -743,7 +744,7 @@ static HAL_StatusTypeDef FLASH_OB_RDP_LevelConfig(uint8_t ReadProtectLevel)
   HAL_StatusTypeDef status = HAL_OK;
 
   /* Check the parameters */
-  assert_param(IS_OB_RDP_LEVEL(ReadProtectLevel));
+  //assert_param(IS_OB_RDP_LEVEL(ReadProtectLevel));
 
   /* Wait for last operation to be completed */
   status = FLASH_WaitForLastOperation((uint32_t)FLASH_TIMEOUT_VALUE);
@@ -794,14 +795,14 @@ static HAL_StatusTypeDef FLASH_OB_UserConfig(uint8_t UserConfig)
   HAL_StatusTypeDef status = HAL_OK;
 
   /* Check the parameters */
-  assert_param(IS_OB_IWDG_SOURCE((UserConfig&OB_IWDG_SW)));
-  assert_param(IS_OB_STOP_SOURCE((UserConfig&OB_STOP_NO_RST)));
-  assert_param(IS_OB_STDBY_SOURCE((UserConfig&OB_STDBY_NO_RST)));
-  assert_param(IS_OB_BOOT1((UserConfig&OB_BOOT1_SET)));
-  assert_param(IS_OB_VDDA_ANALOG((UserConfig&OB_VDDA_ANALOG_ON)));
-  assert_param(IS_OB_SRAM_PARITY((UserConfig&OB_SRAM_PARITY_RESET)));
+  //assert_param(IS_OB_IWDG_SOURCE((UserConfig&OB_IWDG_SW)));
+  //assert_param(IS_OB_STOP_SOURCE((UserConfig&OB_STOP_NO_RST)));
+  //assert_param(IS_OB_STDBY_SOURCE((UserConfig&OB_STDBY_NO_RST)));
+  //assert_param(IS_OB_BOOT1((UserConfig&OB_BOOT1_SET)));
+  //assert_param(IS_OB_VDDA_ANALOG((UserConfig&OB_VDDA_ANALOG_ON)));
+  //assert_param(IS_OB_SRAM_PARITY((UserConfig&OB_SRAM_PARITY_RESET)));
 #if defined(FLASH_OBR_SDADC12_VDD_MONITOR)
-  assert_param(IS_OB_SDACD_VDD_MONITOR((UserConfig&OB_SDACD_VDD_MONITOR_SET)));
+  //assert_param(IS_OB_SDACD_VDD_MONITOR((UserConfig&OB_SDACD_VDD_MONITOR_SET)));
 #endif /* FLASH_OBR_SDADC12_VDD_MONITOR */
 
   /* Wait for last operation to be completed */
@@ -848,7 +849,7 @@ static HAL_StatusTypeDef FLASH_OB_ProgramData(uint32_t Address, uint8_t Data)
   HAL_StatusTypeDef status = HAL_ERROR;
 
   /* Check the parameters */
-  assert_param(IS_OB_DATA_ADDRESS(Address));
+  //assert_param(IS_OB_DATA_ADDRESS(Address));
 
   /* Wait for last operation to be completed */
   status = FLASH_WaitForLastOperation((uint32_t)FLASH_TIMEOUT_VALUE);

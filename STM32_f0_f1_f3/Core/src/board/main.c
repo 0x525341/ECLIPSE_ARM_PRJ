@@ -30,7 +30,7 @@ static void cpu_board_ini(void)
 
 static void usart_board_ini(void)
 {
-	clk_enable(CLK_USART1, APB1, GRP2);
+//	clk_enable(CLK_USART1, APB1, GRP2);
 	port_pin_init(USART_PORT, USART_TX_PIN|USART_RX_PIN, PIN_MODE_ALTER, PIN_TYPE_OUT_PUSHPULL, PIN_PULL_NOT, PIN_SPEED_HIGH, PIN_AF_1, PIN_RESET);
 	usart_init(USART_1, 9600, USART_LENGTH_8, USART_PARITY_NONE, USART_STOPBITS_1, 1);
 	usart_start(USART_1);
@@ -40,7 +40,7 @@ static void usart_board_ini(void)
 
 static void i2c_board_ini(void)
 {
-	clk_enable(CLK_I2C1, APB1, GRP1);
+//	clk_enable(CLK_I2C1, APB1, GRP1);
 	port_pin_init(I2C_PORT, I2C_SDA_PIN|I2C_SCL_PIN, PIN_MODE_ALTER, PIN_TYPE_OUT_OPENDRAIN, PIN_PULL_NOT, PIN_SPEED_HIGH, PIN_AF_4, PIN_RESET);
 	i2c_init(I2C_1, 0x00707CBB, 0);
 	i2c_start(I2C_1);
@@ -49,12 +49,12 @@ static void i2c_board_ini(void)
 void board_periphery_init(void)
 {
 	cpu_board_ini();
-	clk_enable(CLK_PORTA, AHB1, GRP1);
-	clk_enable(CLK_PORTB, AHB1, GRP1);
+//	clk_enable(CLK_PORTA, AHB1, GRP1);
+//	clk_enable(CLK_PORTB, AHB1, GRP1);
 	usart_board_ini();
 	i2c_board_ini();
-	clk_enable(CLK_ADC1, APB1, GRP2);
-	adc_x_init(ADC_1, ADC_CLK_SRC_ASYNC);
+//	clk_enable(CLK_ADC1, APB1, GRP2);
+//	adc_x_init(ADC_1, ADC_CLK_SRC_ASYNC);
 	adc_pin_init(PHOTO_PORT, PHOTO_PIN);
 	port_pin_init(LED_PORT, LED_PIN, PIN_MODE_ALTER, PIN_TYPE_OUT_PUSHPULL, PIN_PULL_NOT, PIN_SPEED_LOW, PIN_AF_4, PIN_RESET);
 	nvic_set_priority(SysTick_IRQn, 3);

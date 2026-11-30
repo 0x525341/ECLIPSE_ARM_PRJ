@@ -8,6 +8,8 @@
 #include "stm32f1xx.h"
 #elif defined ( STM32F030x6 )
 #include "stm32f0xx.h"
+#elif defined ( STM32F373xC )
+#include "stm32f373xc.h"
 #endif
 
 #define NVIC_PRIORITYGROUP_0         ((uint32_t)0x00000007) /*!< 0 bit  for pre-emption priority,

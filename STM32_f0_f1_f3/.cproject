@@ -252,53 +252,6 @@
 							</tool>
 						</toolChain>
 					</folderInfo>
-					<folderInfo id="ilg.gnuarmeclipse.managedbuild.cross.config.elf.release.117376783.364520329.1992019943" name="/" resourcePath="Drivers/STM32F3xx_HAL_Driver">
-						<toolChain id="ilg.gnuarmeclipse.managedbuild.cross.toolchain.elf.release.1186068703" name="Arm Cross GCC" superClass="ilg.gnuarmeclipse.managedbuild.cross.toolchain.elf.release" unusedChildren="">
-							<option id="ilg.gnuarmeclipse.managedbuild.cross.option.addtools.createflash.315195041.1137857511" name="Create flash image" superClass="ilg.gnuarmeclipse.managedbuild.cross.option.addtools.createflash.315195041"/>
-							<option id="ilg.gnuarmeclipse.managedbuild.cross.option.addtools.createlisting.1564544584.1384496565" name="Create extended listing" superClass="ilg.gnuarmeclipse.managedbuild.cross.option.addtools.createlisting.1564544584"/>
-							<option id="ilg.gnuarmeclipse.managedbuild.cross.option.addtools.printsize.1184689816.1316806748" name="Print size" superClass="ilg.gnuarmeclipse.managedbuild.cross.option.addtools.printsize.1184689816"/>
-							<option id="ilg.gnuarmeclipse.managedbuild.cross.option.optimization.level.649433538.1426225231" name="Optimization Level" superClass="ilg.gnuarmeclipse.managedbuild.cross.option.optimization.level.649433538"/>
-							<option id="ilg.gnuarmeclipse.managedbuild.cross.option.optimization.messagelength.961037936.1346302200" name="Message length (-fmessage-length=0)" superClass="ilg.gnuarmeclipse.managedbuild.cross.option.optimization.messagelength.961037936"/>
-							<option id="ilg.gnuarmeclipse.managedbuild.cross.option.optimization.signedchar.1743921600.1279235546" name="'char' is signed (-fsigned-char)" superClass="ilg.gnuarmeclipse.managedbuild.cross.option.optimization.signedchar.1743921600"/>
-							<option id="ilg.gnuarmeclipse.managedbuild.cross.option.optimization.functionsections.1369492455.1154113915" name="Function sections (-ffunction-sections)" superClass="ilg.gnuarmeclipse.managedbuild.cross.option.optimization.functionsections.1369492455"/>
-							<option id="ilg.gnuarmeclipse.managedbuild.cross.option.optimization.datasections.1131980923.242107649" name="Data sections (-fdata-sections)" superClass="ilg.gnuarmeclipse.managedbuild.cross.option.optimization.datasections.1131980923"/>
-							<option id="ilg.gnuarmeclipse.managedbuild.cross.option.debugging.level.191760728.1167780925" name="Debug level" superClass="ilg.gnuarmeclipse.managedbuild.cross.option.debugging.level.191760728"/>
-							<option id="ilg.gnuarmeclipse.managedbuild.cross.option.debugging.format.7614752.2036245398" name="Debug format" superClass="ilg.gnuarmeclipse.managedbuild.cross.option.debugging.format.7614752"/>
-							<option id="ilg.gnuarmeclipse.managedbuild.cross.option.toolchain.id.2044219506.1338325027" superClass="ilg.gnuarmeclipse.managedbuild.cross.option.toolchain.id.2044219506"/>
-							<option id="ilg.gnuarmeclipse.managedbuild.cross.option.toolchain.name.1903023263.640683129" superClass="ilg.gnuarmeclipse.managedbuild.cross.option.toolchain.name.1903023263"/>
-							<option id="ilg.gnuarmeclipse.managedbuild.cross.option.architecture.706814025.248837814" name="Architecture" superClass="ilg.gnuarmeclipse.managedbuild.cross.option.architecture.706814025"/>
-							<option id="ilg.gnuarmeclipse.managedbuild.cross.option.arm.target.family.321821900.2138950704" name="Arm family (-mcpu)" superClass="ilg.gnuarmeclipse.managedbuild.cross.option.arm.target.family.321821900"/>
-							<option id="ilg.gnuarmeclipse.managedbuild.cross.option.arm.target.instructionset.1748633319.1630096410" name="Instruction set" superClass="ilg.gnuarmeclipse.managedbuild.cross.option.arm.target.instructionset.1748633319"/>
-							<option id="ilg.gnuarmeclipse.managedbuild.cross.option.command.prefix.1709750719.215789003" name="Prefix" superClass="ilg.gnuarmeclipse.managedbuild.cross.option.command.prefix.1709750719"/>
-							<option id="ilg.gnuarmeclipse.managedbuild.cross.option.command.c.1184156677.979578352" name="C compiler" superClass="ilg.gnuarmeclipse.managedbuild.cross.option.command.c.1184156677"/>
-							<option id="ilg.gnuarmeclipse.managedbuild.cross.option.command.cpp.1689406927.1396932720" name="C++ compiler" superClass="ilg.gnuarmeclipse.managedbuild.cross.option.command.cpp.1689406927"/>
-							<option id="ilg.gnuarmeclipse.managedbuild.cross.option.command.ar.952462559.831532719" name="Archiver" superClass="ilg.gnuarmeclipse.managedbuild.cross.option.command.ar.952462559"/>
-							<option id="ilg.gnuarmeclipse.managedbuild.cross.option.command.objcopy.762198587.1335159676" name="Hex/Bin converter" superClass="ilg.gnuarmeclipse.managedbuild.cross.option.command.objcopy.762198587"/>
-							<option id="ilg.gnuarmeclipse.managedbuild.cross.option.command.objdump.585208890.1139078427" name="Listing generator" superClass="ilg.gnuarmeclipse.managedbuild.cross.option.command.objdump.585208890"/>
-							<option id="ilg.gnuarmeclipse.managedbuild.cross.option.command.size.1700774783.1791293536" name="Size command" superClass="ilg.gnuarmeclipse.managedbuild.cross.option.command.size.1700774783"/>
-							<option id="ilg.gnuarmeclipse.managedbuild.cross.option.command.make.1389159344.174511353" name="Build command" superClass="ilg.gnuarmeclipse.managedbuild.cross.option.command.make.1389159344"/>
-							<option id="ilg.gnuarmeclipse.managedbuild.cross.option.command.rm.2096333697.1346776568" name="Remove command" superClass="ilg.gnuarmeclipse.managedbuild.cross.option.command.rm.2096333697"/>
-							<option id="ilg.gnuarmeclipse.managedbuild.cross.option.optimization.nocommon.903817989.536141007" name="No common unitialized (-fno-common)" superClass="ilg.gnuarmeclipse.managedbuild.cross.option.optimization.nocommon.903817989"/>
-							<option id="ilg.gnuarmeclipse.managedbuild.cross.option.warnings.allwarn.870153954.1723888358" name="Enable all common warnings (-Wall)" superClass="ilg.gnuarmeclipse.managedbuild.cross.option.warnings.allwarn.870153954"/>
-							<option id="ilg.gnuarmeclipse.managedbuild.cross.option.warnings.extrawarn.1500465982.1288178506" name="Enable extra warnings (-Wextra)" superClass="ilg.gnuarmeclipse.managedbuild.cross.option.warnings.extrawarn.1500465982"/>
-							<option id="ilg.gnuarmeclipse.managedbuild.cross.option.warnings.shadow.292849664.1563258216" name="Warn if shadowed variable (-Wshadow)" superClass="ilg.gnuarmeclipse.managedbuild.cross.option.warnings.shadow.292849664"/>
-							<option id="ilg.gnuarmeclipse.managedbuild.cross.option.optimization.freestanding.199928101.404154576" name="Assume freestanding environment (-ffreestanding)" superClass="ilg.gnuarmeclipse.managedbuild.cross.option.optimization.freestanding.199928101"/>
-							<option id="ilg.gnuarmeclipse.managedbuild.cross.option.arm.target.architecture.748326845.1899082678" name="Architecture (-march)" superClass="ilg.gnuarmeclipse.managedbuild.cross.option.arm.target.architecture.748326845"/>
-							<tool id="ilg.gnuarmeclipse.managedbuild.cross.tool.assembler.873514737" name="GNU Arm Cross Assembler" superClass="ilg.gnuarmeclipse.managedbuild.cross.tool.assembler.2102792643">
-								<inputType id="ilg.gnuarmeclipse.managedbuild.cross.tool.assembler.input.356073282" superClass="ilg.gnuarmeclipse.managedbuild.cross.tool.assembler.input"/>
-							</tool>
-							<tool id="ilg.gnuarmeclipse.managedbuild.cross.tool.c.compiler.1808656288" name="GNU Arm Cross C Compiler" superClass="ilg.gnuarmeclipse.managedbuild.cross.tool.c.compiler.960389383">
-								<inputType id="ilg.gnuarmeclipse.managedbuild.cross.tool.c.compiler.input.619984871" superClass="ilg.gnuarmeclipse.managedbuild.cross.tool.c.compiler.input"/>
-							</tool>
-							<tool id="ilg.gnuarmeclipse.managedbuild.cross.tool.cpp.compiler.2019771412" name="GNU Arm Cross C++ Compiler" superClass="ilg.gnuarmeclipse.managedbuild.cross.tool.cpp.compiler.2091707808"/>
-							<tool id="ilg.gnuarmeclipse.managedbuild.cross.tool.c.linker.1375088104" name="GNU Arm Cross C Linker" superClass="ilg.gnuarmeclipse.managedbuild.cross.tool.c.linker.1922543512"/>
-							<tool id="ilg.gnuarmeclipse.managedbuild.cross.tool.cpp.linker.655100096" name="GNU Arm Cross C++ Linker" superClass="ilg.gnuarmeclipse.managedbuild.cross.tool.cpp.linker.912207561"/>
-							<tool id="ilg.gnuarmeclipse.managedbuild.cross.tool.archiver.1712485728" name="GNU Arm Cross Archiver" superClass="ilg.gnuarmeclipse.managedbuild.cross.tool.archiver.2109907625"/>
-							<tool id="ilg.gnuarmeclipse.managedbuild.cross.tool.createflash.1788611818" name="GNU Arm Cross Create Flash Image" superClass="ilg.gnuarmeclipse.managedbuild.cross.tool.createflash.811282398"/>
-							<tool id="ilg.gnuarmeclipse.managedbuild.cross.tool.createlisting.1391166789" name="GNU Arm Cross Create Listing" superClass="ilg.gnuarmeclipse.managedbuild.cross.tool.createlisting.1907095452"/>
-							<tool id="ilg.gnuarmeclipse.managedbuild.cross.tool.printsize.1668513649" name="GNU Arm Cross Print Size" superClass="ilg.gnuarmeclipse.managedbuild.cross.tool.printsize.1303937268"/>
-						</toolChain>
-					</folderInfo>
 					<sourceEntries>
 						<entry excluding="Drivers/STM32F3xx_HAL_Driver|Drivers/STM32F3xx_CMSIS|Drivers/STM32F0xx_CMSIS/Device/ST/STM32F0xx/Source/stm32f0xx_it.c|Drivers/STM32F1xx_HAL_Driver|Drivers/STM32F1xx_CMSIS" flags="VALUE_WORKSPACE_PATH|RESOLVED" kind="sourcePath" name=""/>
 					</sourceEntries>
@@ -384,8 +337,8 @@
 									<listOptionValue builtIn="false" value="HSI_VALUE=8000000"/>
 									<listOptionValue builtIn="false" value="LSE_VALUE=32768"/>
 									<listOptionValue builtIn="false" value="LSI_VALUE=40000"/>
-									<listOptionValue builtIn="false" value="HAL_FLASH_MODULE_ENABLED"/>
 									<listOptionValue builtIn="false" value="STM32F373xC"/>
+									<listOptionValue builtIn="false" value="HAL_FLASH_MODULE_ENABLED"/>
 								</option>
 								<option id="ilg.gnuarmeclipse.managedbuild.cross.option.c.compiler.other.409296517" name="Other compiler flags" superClass="ilg.gnuarmeclipse.managedbuild.cross.option.c.compiler.other" useByScannerDiscovery="true" value="" valueType="string"/>
 								<inputType id="ilg.gnuarmeclipse.managedbuild.cross.tool.c.compiler.input.692610852" superClass="ilg.gnuarmeclipse.managedbuild.cross.tool.c.compiler.input"/>
@@ -394,7 +347,7 @@
 							<tool id="ilg.gnuarmeclipse.managedbuild.cross.tool.c.linker.108659872" name="GNU Arm Cross C Linker" superClass="ilg.gnuarmeclipse.managedbuild.cross.tool.c.linker">
 								<option id="ilg.gnuarmeclipse.managedbuild.cross.option.c.linker.gcsections.294066504" name="Remove unused sections (-Xlinker --gc-sections)" superClass="ilg.gnuarmeclipse.managedbuild.cross.option.c.linker.gcsections" useByScannerDiscovery="false" value="false" valueType="boolean"/>
 								<option IS_BUILTIN_EMPTY="false" IS_VALUE_EMPTY="false" id="ilg.gnuarmeclipse.managedbuild.cross.option.c.linker.scriptfile.1196243071" name="Script files (-T)" superClass="ilg.gnuarmeclipse.managedbuild.cross.option.c.linker.scriptfile" useByScannerDiscovery="false" valueType="stringList">
-									<listOptionValue builtIn="false" value="&quot;${workspace_loc:/${ProjName}/ldscript/STM32F103RETX_FLASH.ld}&quot;"/>
+									<listOptionValue builtIn="false" value="&quot;${workspace_loc:/${ProjName}/ldscript/STM32F373CCTX_FLASH.ld}&quot;"/>
 								</option>
 								<option id="ilg.gnuarmeclipse.managedbuild.cross.option.c.linker.usenewlibnosys.199440204" name="Do not use syscalls (--specs=nosys.specs)" superClass="ilg.gnuarmeclipse.managedbuild.cross.option.c.linker.usenewlibnosys" useByScannerDiscovery="false" value="true" valueType="boolean"/>
 								<option id="ilg.gnuarmeclipse.managedbuild.cross.option.c.linker.nostart.1674434927" name="Do not use standard start files (-nostartfiles)" superClass="ilg.gnuarmeclipse.managedbuild.cross.option.c.linker.nostart" useByScannerDiscovery="false" value="false" valueType="boolean"/>
@@ -423,6 +376,7 @@
 							</tool>
 						</toolChain>
 					</folderInfo>
+					<fileInfo id="ilg.gnuarmeclipse.managedbuild.cross.config.elf.release.117376783.1347769875.287923260" name="stm32f3xx_hal.h" rcbsApplicability="disable" resourcePath="Drivers/STM32F3xx_HAL_Driver/Inc/stm32f3xx_hal.h" toolsToInvoke=""/>
 					<sourceEntries>
 						<entry excluding="Drivers/STM32F1xx_HAL_Driver|Drivers/STM32F1xx_CMSIS|Drivers/STM32F0xx_HAL_Driver|Drivers/STM32F0xx_CMSIS" flags="VALUE_WORKSPACE_PATH|RESOLVED" kind="sourcePath" name=""/>
 					</sourceEntries>
